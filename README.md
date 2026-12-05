@@ -4,7 +4,7 @@ Hi, I'm Tam — a Data Analyst working with SQL, Power BI, and Python.
 This GitHub is where I keep my end-to-end data analysis and BI projects, from cleaning raw Excel/API data to building Star Schemas, SQL queries, and Power BI reports.
 
 - LinkedIn: [linkedin.com/in/your-linkedin-handle](https://www.linkedin.com/in/your-linkedin-handle)
-- Email: your.email@example.com
+- Email: tamnguyen130620004@gmail.com
 - Live project: [vn30-equity.onrender.com](https://vn30-equity.onrender.com)
 
 ---
