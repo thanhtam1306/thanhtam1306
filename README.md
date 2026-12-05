@@ -5,7 +5,6 @@ This GitHub is where I keep my end-to-end data analysis and BI projects, from cl
 
 - LinkedIn: [linkedin.com/in/your-linkedin-handle](https://www.linkedin.com/in/your-linkedin-handle)
 - Email: tamnguyen130620004@gmail.com
-- Live project: [vn30-equity.onrender.com](https://vn30-equity.onrender.com)
 
 ---
 
