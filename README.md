@@ -1,7 +1,7 @@
 # Nguyen Hoang Thanh Tam
 
 Hi, I'm Tam — a Data Analyst working with SQL, Power BI, and Python.  
-This GitHub is where I keep my end-to-end data analysis and BI projects, from cleaning raw Excel/API data to building Star Schemas, SQL queries, and Power BI reports.
+This GitHub is where I keep my end-to-end analytics projects, from raw Excel/API ingestion, Star Schemas, SQL, and Power BI reporting to statistical modeling and applied machine learning.
 
 - LinkedIn: [linkedin.com/in/thanhtam1306](https://www.linkedin.com/in/thanhtam1306/)
 - Email: tamnguyen130620004@gmail.com
