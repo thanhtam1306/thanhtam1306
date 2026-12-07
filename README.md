@@ -19,8 +19,9 @@ Stock market and foreign flow analysis on 30 VN30 tickers (HOSE & HNX).
 
 ### 2. [Dak Lak Ethnic Socioeconomic Analytics](https://github.com/thanhtam1306/daklak-ethnic-socioeconomic-analytics)
 Socioeconomic analysis of 53 ethnic minority groups across 15 districts and 146 communes in Dak Lak Province.
-- Cleaned and unpivoted 8 multi-header Excel files (91 sheets) into Parquet files.
-- Built a Star Schema (4 Dim, 12 Fact) in PostgreSQL and DuckDB, plus a 4-page Power BI dashboard (100 DAX measures) with a budget estimation view.
+- Cleaned and unpivoted 8 multi-header Excel survey files (91 sheets) into Parquet files and built a Star Schema (4 Dim, 12 Fact, 5 SQL Window Views) in PostgreSQL and DuckDB.
+- Added quantitative modeling & legal-constrained policy optimization (scipy, statsmodels, scikit-learn) on KY_2024 ground-truth: nested Fractional Logit / Huber RLM (5-Fold CV R² up to 0.638), 9 non-parametric hypothesis tests, EWM/PCA & K-Means clustering, MILP budget optimization (+29.6% impact at 500B VND vs proportional split), and Monte Carlo sensitivity across 5 DuckDB/PostgreSQL quant marts.
+- Built a 4-page Power BI dashboard (100 DAX measures) and a Flask + ECharts local workbench with live MILP policy tuning and SQL-guarded Q&A.
 
 ### 3. [Airline Operations Analytics](https://github.com/thanhtam1306/airline-operations-analytics)
 Flight delay and operations analysis using US DOT BTS data (3.45M+ flight records).
