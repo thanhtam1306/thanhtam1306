@@ -14,6 +14,7 @@ This GitHub is where I keep my end-to-end data analysis and BI projects, from cl
 Stock market and foreign flow analysis on 30 VN30 tickers (HOSE & HNX).
 - Collected 246 trading sessions (Nov 2025 – Nov 2026) from CafeF and 7 quarters of financial ratios from Simplize.
 - Modeled into a Star Schema (4 Dim, 3 Fact) in PostgreSQL and DuckDB, with 17 SQL analysis queries.
+- Added statistical & risk modeling (scipy, statsmodels, scikit-learn): hypothesis tests, Markowitz optimization, Monte Carlo & EWMA VaR/CVaR, Fair P/B Huber regression, and K-Means clustering across 5 DuckDB quant marts.
 - Built a 6-page Power BI report (81 DAX measures) and a Flask + ECharts web app for stock lookup and backtesting.
 
 ### 2. [Dak Lak Ethnic Socioeconomic Analytics](https://github.com/thanhtam1306/daklak-ethnic-socioeconomic-analytics)
